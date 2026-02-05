@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="examples/SharpSDK.Examples.csproj" />
+  <Project Path="SharpSDK.csproj" />
+</Solution>
